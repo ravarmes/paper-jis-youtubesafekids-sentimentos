@@ -1,0 +1,937 @@
+{
+  "esquemas": {
+    "frase": {
+      "n": 2627,
+      "acuracia": 0.8138561096307575,
+      "f1_macro": 0.8127244464493165,
+      "f1_neg": 0.8803827751196173,
+      "recall_neg": 0.863849765258216,
+      "precisao_neg": 0.8975609756097561,
+      "f1_neu": 0.7967032967032966,
+      "f1_pos": 0.7610872675250359,
+      "erro_fronteira": 0.07613247049866768,
+      "ic_f1_macro": [
+        0.7896070914085931,
+        0.8349898883132929
+      ],
+      "ic_recall_neg": [
+        0.8274396039603961,
+        0.8955058869218819
+      ],
+      "unidade_bootstrap": "video",
+      "por_categoria": {
+        "adulta": {
+          "n": 850,
+          "rotulos": [
+            660,
+            155,
+            35
+          ],
+          "preditos": [
+            633,
+            170,
+            47
+          ],
+          "taxa_pred_neg": 0.7447058823529412,
+          "taxa_rotulo_neg": 0.7764705882352941,
+          "n_neg": 660,
+          "recall_neg": 0.9,
+          "precisao_neg": 0.9383886255924171,
+          "n_pred_neg": 633,
+          "n_acerto_neg": 594,
+          "falso_neg": 0.20526315789473684,
+          "n_falso_neg": 39,
+          "acuracia": 0.8494117647058823
+        },
+        "classica": {
+          "n": 71,
+          "rotulos": [
+            67,
+            4,
+            0
+          ],
+          "preditos": [
+            63,
+            7,
+            1
+          ],
+          "taxa_pred_neg": 0.8873239436619719,
+          "taxa_rotulo_neg": 0.9436619718309859,
+          "n_neg": 67,
+          "recall_neg": 0.8955223880597015,
+          "precisao_neg": 0.9523809523809523,
+          "n_pred_neg": 63,
+          "n_acerto_neg": 60,
+          "falso_neg": 0.75,
+          "n_falso_neg": 3,
+          "acuracia": 0.8591549295774648
+        },
+        "narrativa": {
+          "n": 1097,
+          "rotulos": [
+            116,
+            622,
+            359
+          ],
+          "preditos": [
+            110,
+            641,
+            346
+          ],
+          "taxa_pred_neg": 0.10027347310847767,
+          "taxa_rotulo_neg": 0.105742935278031,
+          "n_neg": 116,
+          "recall_neg": 0.646551724137931,
+          "precisao_neg": 0.6818181818181818,
+          "n_pred_neg": 110,
+          "n_acerto_neg": 75,
+          "falso_neg": 0.03567787971457696,
+          "n_falso_neg": 35,
+          "acuracia": 0.740200546946217
+        },
+        "educativa": {
+          "n": 609,
+          "rotulos": [
+            9,
+            294,
+            306
+          ],
+          "preditos": [
+            14,
+            291,
+            304
+          ],
+          "taxa_pred_neg": 0.022988505747126436,
+          "taxa_rotulo_neg": 0.014778325123152709,
+          "n_neg": 9,
+          "recall_neg": null,
+          "precisao_neg": 0.5,
+          "n_pred_neg": 14,
+          "n_acerto_neg": 7,
+          "falso_neg": 0.011666666666666667,
+          "n_falso_neg": 7,
+          "acuracia": 0.8916256157635468
+        }
+      }
+    },
+    "video": {
+      "n": 2627,
+      "acuracia": 0.7948229920060906,
+      "f1_macro": 0.7927905506657057,
+      "f1_neg": 0.8718251624335499,
+      "recall_neg": 0.8661971830985915,
+      "precisao_neg": 0.8775267538644471,
+      "f1_neu": 0.7741935483870968,
+      "f1_pos": 0.7323529411764705,
+      "erro_fronteira": 0.08260373049105443,
+      "ic_f1_macro": [
+        0.7676270229865372,
+        0.8162783557120328
+      ],
+      "ic_recall_neg": [
+        0.8328570399341293,
+        0.8931218556218556
+      ],
+      "unidade_bootstrap": "video",
+      "por_categoria": {
+        "adulta": {
+          "n": 850,
+          "rotulos": [
+            660,
+            155,
+            35
+          ],
+          "preditos": [
+            631,
+            175,
+            44
+          ],
+          "taxa_pred_neg": 0.7423529411764705,
+          "taxa_rotulo_neg": 0.7764705882352941,
+          "n_neg": 660,
+          "recall_neg": 0.9015151515151515,
+          "precisao_neg": 0.9429477020602218,
+          "n_pred_neg": 631,
+          "n_acerto_neg": 595,
+          "falso_neg": 0.18947368421052632,
+          "n_falso_neg": 36,
+          "acuracia": 0.8541176470588235
+        },
+        "classica": {
+          "n": 71,
+          "rotulos": [
+            67,
+            4,
+            0
+          ],
+          "preditos": [
+            64,
+            6,
+            1
+          ],
+          "taxa_pred_neg": 0.9014084507042254,
+          "taxa_rotulo_neg": 0.9436619718309859,
+          "n_neg": 67,
+          "recall_neg": 0.9253731343283582,
+          "precisao_neg": 0.96875,
+          "n_pred_neg": 64,
+          "n_acerto_neg": 62,
+          "falso_neg": 0.5,
+          "n_falso_neg": 2,
+          "acuracia": 0.9014084507042254
+        },
+        "narrativa": {
+          "n": 1097,
+          "rotulos": [
+            116,
+            622,
+            359
+          ],
+          "preditos": [
+            127,
+            652,
+            318
+          ],
+          "taxa_pred_neg": 0.11577028258887875,
+          "taxa_rotulo_neg": 0.105742935278031,
+          "n_neg": 116,
+          "recall_neg": 0.646551724137931,
+          "precisao_neg": 0.5905511811023622,
+          "n_pred_neg": 127,
+          "n_acerto_neg": 75,
+          "falso_neg": 0.053007135575942915,
+          "n_falso_neg": 52,
+          "acuracia": 0.7137648131267093
+        },
+        "educativa": {
+          "n": 609,
+          "rotulos": [
+            9,
+            294,
+            306
+          ],
+          "preditos": [
+            19,
+            293,
+            297
+          ],
+          "taxa_pred_neg": 0.031198686371100164,
+          "taxa_rotulo_neg": 0.014778325123152709,
+          "n_neg": 9,
+          "recall_neg": null,
+          "precisao_neg": 0.3157894736842105,
+          "n_pred_neg": 19,
+          "n_acerto_neg": 6,
+          "falso_neg": 0.021666666666666667,
+          "n_falso_neg": 13,
+          "acuracia": 0.8456486042692939
+        }
+      }
+    },
+    "serie": {
+      "n": 2627,
+      "acuracia": 0.7894937190711838,
+      "f1_macro": 0.7886964161507001,
+      "f1_neg": 0.8659916617033949,
+      "recall_neg": 0.8532863849765259,
+      "precisao_neg": 0.879081015719468,
+      "f1_neu": 0.7661920073495637,
+      "f1_pos": 0.7339055793991417,
+      "erro_fronteira": 0.08564902931100114,
+      "ic_f1_macro": [
+        0.7523648615670431,
+        0.8178057721074037
+      ],
+      "ic_recall_neg": [
+        0.7823069003748482,
+        0.8906676743875226
+      ],
+      "unidade_bootstrap": "serie",
+      "por_categoria": {
+        "adulta": {
+          "n": 850,
+          "rotulos": [
+            660,
+            155,
+            35
+          ],
+          "preditos": [
+            619,
+            172,
+            59
+          ],
+          "taxa_pred_neg": 0.7282352941176471,
+          "taxa_rotulo_neg": 0.7764705882352941,
+          "n_neg": 660,
+          "recall_neg": 0.8833333333333333,
+          "precisao_neg": 0.9418416801292407,
+          "n_pred_neg": 619,
+          "n_acerto_neg": 583,
+          "falso_neg": 0.18947368421052632,
+          "n_falso_neg": 36,
+          "acuracia": 0.8282352941176471
+        },
+        "classica": {
+          "n": 71,
+          "rotulos": [
+            67,
+            4,
+            0
+          ],
+          "preditos": [
+            66,
+            5,
+            0
+          ],
+          "taxa_pred_neg": 0.9295774647887324,
+          "taxa_rotulo_neg": 0.9436619718309859,
+          "n_neg": 67,
+          "recall_neg": 0.9402985074626866,
+          "precisao_neg": 0.9545454545454546,
+          "n_pred_neg": 66,
+          "n_acerto_neg": 63,
+          "falso_neg": 0.75,
+          "n_falso_neg": 3,
+          "acuracia": 0.9014084507042254
+        },
+        "narrativa": {
+          "n": 1097,
+          "rotulos": [
+            116,
+            622,
+            359
+          ],
+          "preditos": [
+            128,
+            641,
+            328
+          ],
+          "taxa_pred_neg": 0.11668185961713765,
+          "taxa_rotulo_neg": 0.105742935278031,
+          "n_neg": 116,
+          "recall_neg": 0.6551724137931034,
+          "precisao_neg": 0.59375,
+          "n_pred_neg": 128,
+          "n_acerto_neg": 76,
+          "falso_neg": 0.053007135575942915,
+          "n_falso_neg": 52,
+          "acuracia": 0.7101185050136737
+        },
+        "educativa": {
+          "n": 609,
+          "rotulos": [
+            9,
+            294,
+            306
+          ],
+          "preditos": [
+            14,
+            284,
+            311
+          ],
+          "taxa_pred_neg": 0.022988505747126436,
+          "taxa_rotulo_neg": 0.014778325123152709,
+          "n_neg": 9,
+          "recall_neg": null,
+          "precisao_neg": 0.35714285714285715,
+          "n_pred_neg": 14,
+          "n_acerto_neg": 5,
+          "falso_neg": 0.015,
+          "n_falso_neg": 9,
+          "acuracia": 0.8653530377668309
+        }
+      }
+    }
+  },
+  "diferencas": {
+    "frase-video": {
+      "delta_f1_macro": 0.019933895783610822,
+      "ic": [
+        0.006604845835481913,
+        0.033264080589506105
+      ],
+      "delta_recall_neg": -0.0023474178403755097
+    },
+    "frase-serie": {
+      "delta_f1_macro": 0.024028030298616443,
+      "ic": [
+        0.010019752098078252,
+        0.03770464081367365
+      ],
+      "delta_recall_neg": 0.010563380281690127
+    }
+  },
+  "rebaixamento_videos": {
+    "frase": {
+      "adulta": {
+        "n_videos": 81,
+        "rebaixa_oraculo": 66,
+        "rebaixa_modelo": 63,
+        "rebaixa_modelo_nao_oraculo": 1,
+        "oraculo_nao_modelo": 4
+      },
+      "classica": {
+        "n_videos": 6,
+        "rebaixa_oraculo": 6,
+        "rebaixa_modelo": 6,
+        "rebaixa_modelo_nao_oraculo": 0,
+        "oraculo_nao_modelo": 0,
+        "videos_rebaixados": [
+          {
+            "video": "v010",
+            "rotulos": [
+              13,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v012",
+            "rotulos": [
+              15,
+              0,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v102",
+            "rotulos": [
+              9,
+              0,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v130",
+            "rotulos": [
+              13,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v138",
+            "rotulos": [
+              8,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v144",
+            "rotulos": [
+              9,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          }
+        ]
+      },
+      "narrativa": {
+        "n_videos": 92,
+        "rebaixa_oraculo": 7,
+        "rebaixa_modelo": 5,
+        "rebaixa_modelo_nao_oraculo": 1,
+        "oraculo_nao_modelo": 3,
+        "videos_rebaixados": [
+          {
+            "video": "v013",
+            "rotulos": [
+              8,
+              4,
+              3
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": false
+          },
+          {
+            "video": "v039",
+            "rotulos": [
+              7,
+              1,
+              7
+            ],
+            "rebaixa_oraculo": false,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v051",
+            "rotulos": [
+              9,
+              0,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v076",
+            "rotulos": [
+              8,
+              1,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v127",
+            "rotulos": [
+              8,
+              1,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v152",
+            "rotulos": [
+              8,
+              1,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v170",
+            "rotulos": [
+              6,
+              4,
+              5
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": false
+          },
+          {
+            "video": "v205",
+            "rotulos": [
+              6,
+              5,
+              4
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": false
+          }
+        ]
+      },
+      "educativa": {
+        "n_videos": 44,
+        "rebaixa_oraculo": 0,
+        "rebaixa_modelo": 0,
+        "rebaixa_modelo_nao_oraculo": 0,
+        "oraculo_nao_modelo": 0,
+        "videos_rebaixados": []
+      },
+      "_n_videos": 223
+    },
+    "video": {
+      "adulta": {
+        "n_videos": 81,
+        "rebaixa_oraculo": 66,
+        "rebaixa_modelo": 64,
+        "rebaixa_modelo_nao_oraculo": 2,
+        "oraculo_nao_modelo": 4
+      },
+      "classica": {
+        "n_videos": 6,
+        "rebaixa_oraculo": 6,
+        "rebaixa_modelo": 6,
+        "rebaixa_modelo_nao_oraculo": 0,
+        "oraculo_nao_modelo": 0,
+        "videos_rebaixados": [
+          {
+            "video": "v010",
+            "rotulos": [
+              13,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v012",
+            "rotulos": [
+              15,
+              0,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v102",
+            "rotulos": [
+              9,
+              0,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v130",
+            "rotulos": [
+              13,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v138",
+            "rotulos": [
+              8,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v144",
+            "rotulos": [
+              9,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          }
+        ]
+      },
+      "narrativa": {
+        "n_videos": 92,
+        "rebaixa_oraculo": 7,
+        "rebaixa_modelo": 7,
+        "rebaixa_modelo_nao_oraculo": 3,
+        "oraculo_nao_modelo": 3,
+        "videos_rebaixados": [
+          {
+            "video": "v013",
+            "rotulos": [
+              8,
+              4,
+              3
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": false
+          },
+          {
+            "video": "v039",
+            "rotulos": [
+              7,
+              1,
+              7
+            ],
+            "rebaixa_oraculo": false,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v051",
+            "rotulos": [
+              9,
+              0,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v074",
+            "rotulos": [
+              6,
+              1,
+              8
+            ],
+            "rebaixa_oraculo": false,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v076",
+            "rotulos": [
+              8,
+              1,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v092",
+            "rotulos": [
+              0,
+              8,
+              1
+            ],
+            "rebaixa_oraculo": false,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v127",
+            "rotulos": [
+              8,
+              1,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v152",
+            "rotulos": [
+              8,
+              1,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v170",
+            "rotulos": [
+              6,
+              4,
+              5
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": false
+          },
+          {
+            "video": "v205",
+            "rotulos": [
+              6,
+              5,
+              4
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": false
+          }
+        ]
+      },
+      "educativa": {
+        "n_videos": 44,
+        "rebaixa_oraculo": 0,
+        "rebaixa_modelo": 1,
+        "rebaixa_modelo_nao_oraculo": 1,
+        "oraculo_nao_modelo": 0,
+        "videos_rebaixados": [
+          {
+            "video": "v052",
+            "rotulos": [
+              2,
+              12,
+              1
+            ],
+            "rebaixa_oraculo": false,
+            "rebaixa_modelo": true
+          }
+        ]
+      },
+      "_n_videos": 223
+    },
+    "serie": {
+      "adulta": {
+        "n_videos": 81,
+        "rebaixa_oraculo": 66,
+        "rebaixa_modelo": 65,
+        "rebaixa_modelo_nao_oraculo": 2,
+        "oraculo_nao_modelo": 3
+      },
+      "classica": {
+        "n_videos": 6,
+        "rebaixa_oraculo": 6,
+        "rebaixa_modelo": 6,
+        "rebaixa_modelo_nao_oraculo": 0,
+        "oraculo_nao_modelo": 0,
+        "videos_rebaixados": [
+          {
+            "video": "v010",
+            "rotulos": [
+              13,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v012",
+            "rotulos": [
+              15,
+              0,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v102",
+            "rotulos": [
+              9,
+              0,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v130",
+            "rotulos": [
+              13,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v138",
+            "rotulos": [
+              8,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v144",
+            "rotulos": [
+              9,
+              1,
+              0
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          }
+        ]
+      },
+      "narrativa": {
+        "n_videos": 92,
+        "rebaixa_oraculo": 7,
+        "rebaixa_modelo": 6,
+        "rebaixa_modelo_nao_oraculo": 1,
+        "oraculo_nao_modelo": 2,
+        "videos_rebaixados": [
+          {
+            "video": "v013",
+            "rotulos": [
+              8,
+              4,
+              3
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v039",
+            "rotulos": [
+              7,
+              1,
+              7
+            ],
+            "rebaixa_oraculo": false,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v051",
+            "rotulos": [
+              9,
+              0,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v076",
+            "rotulos": [
+              8,
+              1,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v127",
+            "rotulos": [
+              8,
+              1,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v152",
+            "rotulos": [
+              8,
+              1,
+              6
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": true
+          },
+          {
+            "video": "v170",
+            "rotulos": [
+              6,
+              4,
+              5
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": false
+          },
+          {
+            "video": "v205",
+            "rotulos": [
+              6,
+              5,
+              4
+            ],
+            "rebaixa_oraculo": true,
+            "rebaixa_modelo": false
+          }
+        ]
+      },
+      "educativa": {
+        "n_videos": 44,
+        "rebaixa_oraculo": 0,
+        "rebaixa_modelo": 0,
+        "rebaixa_modelo_nao_oraculo": 0,
+        "oraculo_nao_modelo": 0,
+        "videos_rebaixados": []
+      },
+      "_n_videos": 223
+    }
+  },
+  "protocolo": {
+    "n_frases": 2627,
+    "n_grupos_video": 223,
+    "n_grupos_serie": 101,
+    "n_series_multivideo": 21,
+    "frases_series_multivideo": 1696,
+    "serie_fold_min": 251,
+    "serie_fold_max": 730,
+    "serie_fold_neg_min": 0.099601593625498,
+    "serie_fold_neg_max": 0.6465753424657534,
+    "serie_treino_min": 1897
+  }
+}

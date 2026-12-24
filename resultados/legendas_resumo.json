@@ -1,0 +1,66 @@
+{
+ "n_pares": 136,
+ "mascaras_na_legenda": 3,
+ "wer_medio": 0.12764779411764707,
+ "contagens": {
+  "todas": {
+   "palavroes": {
+    "n": 11,
+    "mantidas": 1,
+    "taxa": 0.09090909090909091
+   },
+   "outras": {
+    "n": 1412,
+    "mantidas": 1276,
+    "taxa": 0.9036827195467422
+   },
+   "frases_com_palavrao": 9,
+   "frases_palavrao_omitido": 8,
+   "frases": 136
+  },
+  "negativas": {
+   "palavroes": {
+    "n": 10,
+    "mantidas": 1,
+    "taxa": 0.1
+   },
+   "outras": {
+    "n": 69,
+    "mantidas": 50,
+    "taxa": 0.7246376811594203
+   },
+   "frases_com_palavrao": 8,
+   "frases_palavrao_omitido": 7,
+   "frases": 13
+  }
+ },
+ "lista": [
+  "arrombado",
+  "babaca",
+  "bosta",
+  "buceta",
+  "cacete",
+  "cagar",
+  "cagou",
+  "caralho",
+  "cu",
+  "cuzao",
+  "desgracada",
+  "desgracado",
+  "foda",
+  "fodase",
+  "foder",
+  "fodida",
+  "fodido",
+  "merda",
+  "merdas",
+  "otario",
+  "piroca",
+  "porra",
+  "puta",
+  "putas",
+  "puto",
+  "putos",
+  "viado"
+ ]
+}

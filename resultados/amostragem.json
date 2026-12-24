@@ -1,0 +1,152 @@
+{
+  "min_frases": 6,
+  "sorteios": 1000,
+  "esquemas": {
+    "video": {
+      "n_videos": 199,
+      "n_por_parte": 174,
+      "muda_modelo": 0.05776884422110552,
+      "muda_rotulo": 0.043809045226130654,
+      "videos_acima_10": 32,
+      "videos_acima_25": 19,
+      "por_categoria": {
+        "adulta": {
+          "n": 68,
+          "muda_modelo": 0.06194117647058823,
+          "acima_10": 13
+        },
+        "classica": {
+          "n": 6,
+          "muda_modelo": 0.022500000000000003,
+          "acima_10": 0
+        },
+        "narrativa": {
+          "n": 81,
+          "muda_modelo": 0.07882716049382715,
+          "acima_10": 18
+        },
+        "educativa": {
+          "n": 44,
+          "muda_modelo": 0.017363636363636362,
+          "acima_10": 1
+        }
+      },
+      "omissao": {
+        "todas": {
+          "n": 1786,
+          "n_neg": 114,
+          "taxa": 0.06382978723404255,
+          "ic": [
+            0.047824177922015945,
+            0.08407027236047963
+          ]
+        },
+        "amarela": {
+          "n": 1126,
+          "n_neg": 97,
+          "taxa": 0.08614564831261101
+        },
+        "verde": {
+          "n": 660,
+          "n_neg": 17,
+          "taxa": 0.025757575757575757
+        },
+        "por_categoria": {
+          "adulta": {
+            "n": 219,
+            "n_neg": 65,
+            "taxa": 0.2968036529680365
+          },
+          "classica": {
+            "n": 7,
+            "n_neg": 5,
+            "taxa": 0.7142857142857143
+          },
+          "narrativa": {
+            "n": 970,
+            "n_neg": 41,
+            "taxa": 0.042268041237113405
+          },
+          "educativa": {
+            "n": 590,
+            "n_neg": 3,
+            "taxa": 0.005084745762711864
+          }
+        }
+      }
+    },
+    "serie": {
+      "n_videos": 199,
+      "n_por_parte": 174,
+      "muda_modelo": 0.05665829145728644,
+      "muda_rotulo": 0.043809045226130654,
+      "videos_acima_10": 33,
+      "videos_acima_25": 20,
+      "por_categoria": {
+        "adulta": {
+          "n": 68,
+          "muda_modelo": 0.06510294117647059,
+          "acima_10": 14
+        },
+        "classica": {
+          "n": 6,
+          "muda_modelo": 0.02816666666666667,
+          "acima_10": 1
+        },
+        "narrativa": {
+          "n": 81,
+          "muda_modelo": 0.07619753086419753,
+          "acima_10": 17
+        },
+        "educativa": {
+          "n": 44,
+          "muda_modelo": 0.011522727272727273,
+          "acima_10": 1
+        }
+      },
+      "omissao": {
+        "todas": {
+          "n": 1800,
+          "n_neg": 125,
+          "taxa": 0.06944444444444445,
+          "ic": [
+            0.042023855314463274,
+            0.10846857397802687
+          ]
+        },
+        "amarela": {
+          "n": 1102,
+          "n_neg": 107,
+          "taxa": 0.09709618874773139
+        },
+        "verde": {
+          "n": 698,
+          "n_neg": 18,
+          "taxa": 0.025787965616045846
+        },
+        "por_categoria": {
+          "adulta": {
+            "n": 231,
+            "n_neg": 77,
+            "taxa": 0.3333333333333333
+          },
+          "classica": {
+            "n": 5,
+            "n_neg": 4,
+            "taxa": 0.8
+          },
+          "narrativa": {
+            "n": 969,
+            "n_neg": 40,
+            "taxa": 0.0412796697626419
+          },
+          "educativa": {
+            "n": 595,
+            "n_neg": 4,
+            "taxa": 0.0067226890756302525
+          }
+        }
+      }
+    }
+  }
+}

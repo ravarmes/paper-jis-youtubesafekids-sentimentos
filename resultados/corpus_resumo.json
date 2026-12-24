@@ -1,0 +1,64 @@
+{
+  "total": 2654,
+  "n_titulos": 237,
+  "n_videos": 225,
+  "n_franquias": 51,
+  "categorias_frases": {
+    "adulta": 864,
+    "educativa": 609,
+    "narrativa": 1110,
+    "classica": 71
+  },
+  "rotulos_por_categoria": {
+    "adulta": {
+      "Negativo": 672,
+      "Neutro": 156,
+      "Positivo": 36
+    },
+    "educativa": {
+      "Neutro": 294,
+      "Positivo": 306,
+      "Negativo": 9
+    },
+    "narrativa": {
+      "Neutro": 632,
+      "Positivo": 362,
+      "Negativo": 116
+    },
+    "classica": {
+      "Negativo": 67,
+      "Neutro": 4
+    }
+  },
+  "revisao_rotulos": {
+    "trocados": 366,
+    "transicoes": {
+      "Negativo -> Neutro": 24,
+      "Negativo -> Positivo": 10,
+      "Neutro -> Negativo": 29,
+      "Neutro -> Positivo": 61,
+      "Positivo -> Negativo": 73,
+      "Positivo -> Neutro": 169
+    },
+    "anteriores_por_categoria": {
+      "adulta": {
+        "Negativo": 662,
+        "Neutro": 175,
+        "Positivo": 27
+      },
+      "classica": {
+        "Negativo": 71
+      },
+      "educativa": {
+        "Neutro": 250,
+        "Positivo": 357,
+        "Negativo": 2
+      },
+      "narrativa": {
+        "Neutro": 558,
+        "Positivo": 491,
+        "Negativo": 61
+      }
+    }
+  }
+}

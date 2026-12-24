@@ -222,8 +222,8 @@ def figura(s, erro, fronteira, idioma: str = "en") -> None:
         cap = [f[: int(round(x * len(f)))].sum() / f.sum() for x in q]
         ax.plot(q, cap, c=cor, ls=ls, lw=1.2, label=rot)
     ax.plot(q, q, c="0.5", lw=0.8, ls=":", label="Marca aleatória" if pt else "Random flagging")
-    ax.set_xlabel("Orçamento de conferência (fração marcada)" if pt else "Review budget (share of items flagged)", fontsize=7.5)
-    ax.set_ylabel("Erros de fronteira capturados" if pt else "Boundary errors captured", fontsize=7.5)
+    ax.set_xlabel("Parcela de itens marcados" if pt else "Share of items flagged", fontsize=7.5)
+    ax.set_ylabel("Erros de fronteira encontrados" if pt else "Boundary errors found", fontsize=7.5)
     ax.set_title("Erros caros enviados ao responsável" if pt else "Costly errors sent to the caregiver", fontsize=8)
     ax.tick_params(labelsize=7)
     ax.grid(alpha=0.25, lw=0.5)
@@ -236,6 +236,8 @@ def figura(s, erro, fronteira, idioma: str = "en") -> None:
         for a in eixos:
             a.xaxis.set_major_formatter(virgula)
             a.yaxis.set_major_formatter(virgula)
+        # as marcas deste eixo vao de 0,05 em 0,05: com uma casa, os rotulos se repetem
+        eixos[0].yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.2f}".replace(".", ",")))
     fig.savefig((FIGURAS_PT if pt else FIGURAS) / "fig-deferencia.pdf", bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
 

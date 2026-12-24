@@ -327,12 +327,12 @@ def macros_generalizacao(m: Macros, g: dict) -> None:
             f"Out-of-fold performance of the same classifier recipe under three partition schemes"
             f" (5 folds, {n_frases} sentences, one model per fold). Values in \\%; brackets are 95\\%"
             " intervals from a bootstrap that resamples videos (series, in the by-series row), not"
-            " sentences. ``Boundary errors'' cross the risk boundary (Negative taken for"
+            " sentences. ``Boundary errors'' change whether the item is demoted (Negative taken for"
             " non-Negative or the reverse).",
             f"Desempenho fora da amostra da mesma receita de classificador em três esquemas de"
             f" partição (5 folds, {n_frases} frases, um modelo por fold). Valores em \\%; entre"
             " colchetes, intervalos de 95\\% por bootstrap que reamostra vídeos (séries, na linha"
-            " por série), e não frases. ``Erros de fronteira'' cruzam a fronteira de risco"
+            " por série), e não frases. ``Erros de fronteira'' mudam se o item é rebaixado ou não"
             " (Negativo tomado por não-Negativo ou o inverso).",
         )
         + "}\\label{tab:generalizacao}",
@@ -541,31 +541,32 @@ def macros_deferencia(m: Macros, d: dict) -> None:
         + tr(
             f"Uncertainty signals as a basis for flagging items for the caregiver to check."
             f" Reference partition: ensemble with temperature scaling, {inteiro(d['n'])} held-out"
-            f" sentences, {inteiro(d['n_erros'])} errors of which {inteiro(d['n_erros_fronteira'])}"
-            " cross the risk boundary. AUROC of each signal for detecting an error and a boundary"
-            " error; AURC is the area under the risk--coverage curve (lower is better); capture is"
-            " the share of boundary errors that fall among the flagged items for a given review"
-            " budget. The last two columns repeat the capture at a 10\\% budget for unseen videos"
-            " and series (single models, cross-fitted temperature; no ensemble, hence no"
-            " disagreement). A random flag captures, on average, exactly the budget.",
+            f" sentences, {inteiro(d['n_erros'])} errors, of which {inteiro(d['n_erros_fronteira'])}"
+            " change whether the item is demoted (boundary errors). AUROC of each signal for detecting"
+            " an error and a boundary error; AURC is the area under the risk--coverage curve (lower is"
+            " better). The next four columns give the share of boundary errors found when 5\\% to 30\\%"
+            " of the items are flagged. The last two repeat this share with 10\\% of the items flagged"
+            " for unseen videos and series (single models, cross-fitted temperature; no ensemble, hence"
+            " no disagreement). On average, a random flag finds a share of the errors equal to the"
+            " share of items flagged.",
             f"Sinais de incerteza como base para marcar itens para o responsável conferir. Partição"
             f" de referência: ensemble com escala de temperatura, {inteiro(d['n'])} frases do teste"
             f" retido, {inteiro(d['n_erros'])} erros, dos quais {inteiro(d['n_erros_fronteira'])}"
-            " cruzam a fronteira de risco. AUROC de cada sinal na detecção de um erro e de um erro de"
-            " fronteira; AURC é a área sob a curva risco--cobertura (menor é melhor); captura é a"
-            " fração dos erros de fronteira que cai entre os itens marcados para um dado orçamento"
-            " de conferência. As duas últimas colunas repetem a captura com orçamento de 10\\% para"
-            " vídeos e séries não vistos (modelos únicos, temperatura de ajuste cruzado; sem"
-            " ensemble, logo sem desacordo). Uma marca aleatória captura, em média, exatamente o"
-            " orçamento.",
+            " mudam se o item é rebaixado ou não (erros de fronteira). AUROC de cada sinal na detecção"
+            " de um erro e de um erro de fronteira; AURC é a área sob a curva risco--cobertura (menor é"
+            " melhor). As quatro colunas seguintes dão a parcela dos erros de fronteira encontrada"
+            " quando 5\\% a 30\\% dos itens são marcados. As duas últimas repetem essa parcela com 10\\%"
+            " dos itens marcados para vídeos e séries não vistos (modelos únicos, temperatura de ajuste"
+            " cruzado; sem ensemble, logo sem desacordo). Em média, uma marca aleatória encontra uma"
+            " parcela dos erros igual à parcela de itens marcados.",
         )
         + "}\\label{tab:deferencia}",
         "\\centering\\footnotesize\\setlength{\\tabcolsep}{4pt}",
         "\\begin{tabular}{@{}lccccccccc@{}}",
         "\\hline\\hline",
         tr(
-            " & \\multicolumn{2}{c}{AUROC} & & \\multicolumn{4}{c}{Boundary errors captured (reference)} & \\multicolumn{2}{c}{At 10\\%, unseen} \\\\",
-            " & \\multicolumn{2}{c}{AUROC} & & \\multicolumn{4}{c}{Capturados (referência)} & \\multicolumn{2}{c}{A 10\\%, não vistos} \\\\",
+            " & \\multicolumn{2}{c}{AUROC} & & \\multicolumn{4}{c}{Boundary errors found (reference)} & \\multicolumn{2}{c}{10\\% flagged, unseen} \\\\",
+            " & \\multicolumn{2}{c}{AUROC} & & \\multicolumn{4}{c}{Encontrados (referência)} & \\multicolumn{2}{c}{10\\% marcados, não vistos} \\\\",
         ),
         tr(
             "Signal & Any error & Boundary & AURC & 5\\% & 10\\% & 20\\% & 30\\% & Videos & Series \\\\",

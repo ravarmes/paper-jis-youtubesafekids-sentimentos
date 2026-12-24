@@ -57,7 +57,7 @@ versioned in `resultados/`, so every analysis can be re-run without retraining.
 
 ## Data
 
-The corpus is the one used to train YouTube Safe Kids, after a blind review of part of its
+The corpus is the one used to train YouTube Safe Kids, after a blind review of some of its
 labels. Its 2,654 sentences were transcribed from YouTube videos with the support of
 transcription tools (Clipto and NotebookLM); each row carries a video code (`VIDEO`), the video
 title and the position in the narrative (`PARTE`).
@@ -76,6 +76,11 @@ labels, and none of its predictions is stored in the corpus. A video can appear 
 by-video partition groups sentences by `VIDEO`; `fontes.py` checks that every title belongs to a
 single video.
 
+**Known issue.** The code `v093` covers two videos from different series, South Park (11 sentences) and Rick and Morty
+(8 sentences), because one sentence was recorded with the identifier of the other video. In the by-video partition the two
+videos always fall in the same fold, so no sentence of either leaks between training and test. The by-series partition uses
+the title and is not affected. We kept the code so that the published partitions can be reproduced.
+
 ## How to cite
 
 See `CITATION.cff`.
@@ -83,6 +88,5 @@ See `CITATION.cff`.
 ## Licence
 
 Code under MIT. The annotation (final label, label before the blind review, votes of the blind
-review, guidelines) under
-CC BY 4.0. The transcribed sentences are short excerpts of third-party videos, reproduced as
+review, guidelines) under CC BY 4.0. The transcribed sentences are short excerpts of third-party videos, reproduced as
 quotation for research purposes; no licence over them is granted. See `LICENSE`.
